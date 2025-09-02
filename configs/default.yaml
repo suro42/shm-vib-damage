@@ -1,0 +1,25 @@
+project:
+  seed: 42
+  n_jobs: -1
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+features:
+  segment_seconds: 4.0
+  sample_rate: 2048
+  window: hann
+  overlap: 0.5
+  stats: [rms, kurtosis, skew, crest_factor]
+  spectral_bands_hz: [[0,10],[10,50],[50,200],[200,500]]
+model:
+  type: RandomForest
+  params:
+    n_estimators: 400
+    max_depth: null
+    class_weight: balanced
+cv:
+  scheme: stratifiedkfold
+  n_splits: 5
+  shuffle: true
+  metrics: [accuracy, f1, roc_auc]

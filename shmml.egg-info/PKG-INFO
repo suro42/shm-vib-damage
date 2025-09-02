@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: shmml
+Version: 0.1.0
+Requires-Dist: fastparquet>=2024.11.0
+Requires-Dist: matplotlib>=3.10.6
+Requires-Dist: numpy>=2.3.2
+Requires-Dist: pandas>=2.3.2
+Requires-Dist: pre-commit>=4.3.0
+Requires-Dist: pyarrow>=21.0.0
+Requires-Dist: pytest>=8.4.1
+Requires-Dist: pyyaml>=6.0.2
+Requires-Dist: rich>=14.1.0
+Requires-Dist: scikit-learn>=1.7.1
+Requires-Dist: scipy>=1.16.1

@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Train",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "src/shmml/train.py",
+            "args": [
+                "--config",
+                "configs/default.yaml"
+            ],
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Evaluate",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "src/shmml/evaluate.py",
+            "args": [
+                "--config",
+                "configs/default.yaml"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

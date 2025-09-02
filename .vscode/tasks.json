@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Train",
+            "type": "shell",
+            "command": "make train"
+        },
+        {
+            "label": "Evaluate",
+            "type": "shell",
+            "command": "make eval"
+        }
+    ]
+}

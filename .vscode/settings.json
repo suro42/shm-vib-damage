@@ -1,0 +1,14 @@
+{
+    // Use the Python interpreter from your venv
+    "python.defaultInterpreterPath": ".venv\\Scripts\\python.exe",
+    // Enable pytest integration in VS Code's Test Explorer
+    "python.testing.pytestEnabled": true,
+    // Auto-format code when you save a file
+    "editor.formatOnSave": true,
+    // Basic type checking by the Pylance language server
+    "python.analysis.typeCheckingMode": "basic",
+    // Hide generated junk in the Explorer view
+    "files.exclude": {
+        "**/__pycache__": true
+    }
+}

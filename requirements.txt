@@ -1,0 +1,11 @@
+numpy
+scipy
+pandas
+scikit-learn
+pyyaml
+matplotlib
+rich
+pytest
+pre-commit
+pyarrow
+fastparquet
